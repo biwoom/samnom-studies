@@ -1,0 +1,11 @@
+{
+  "contract": "3.1.0",
+  "repository": "biwoom/samnom-studies",
+  "works": {
+    "SL13": {
+      "title": "삼론현의",
+      "workId": "text-2232d4ff6b88a8",
+      "release": "SL13-001-C01-D2-p001"
+    }
+  }
+}
