@@ -10,6 +10,13 @@
       "manifest": "001/C01/D2/p001/manifest.json",
       "bytes": 914,
       "sha256": "aceae81be3108081742d17e5dd9f0d3da8a5eee30c37fbc23dce67cd0de9821e"
+    },
+    {
+      "unit": "001",
+      "key": "C01/D2/p002",
+      "manifest": "001/C01/D2/p002/manifest.json",
+      "bytes": 860,
+      "sha256": "69dfddde8ce052a6ba28e7e4ae142d2429029e652e0ced8649d2cef4fd4abb8d"
     }
   ]
 }

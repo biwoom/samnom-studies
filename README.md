@@ -6,7 +6,7 @@
 
 [첫 편 읽기](works/SL13/README.md) · [문헌 안내](https://biwoom.github.io/text/library/d82f6271da4518/) · [CBETA 한문 원문](https://cbetaonline.dila.edu.tw/T1852)
 
-첫 편은 **D2 시범판**입니다. AI가 한문을 독립적으로 다시 읽고 초역과 대조한 단계입니다. 다른 계열 AI의 교차감수와 인간의 전편 감수는 아직 거치지 않았습니다.
+첫 편의 **D2 수정 시범판**을 2026년 12월 17일에 발행했습니다. [첫 시범판](https://github.com/biwoom/samnom-studies/blob/92c70b7e48263a9911fc95bb12d560db264db090/works/SL13/README.md)과 [수정판](works/SL13/README.md)을 각각 읽을 수 있습니다. 다른 계열 AI의 교차감수와 인간의 전편 감수는 아직 거치지 않았습니다.
 
 ## 판과 인용
 
