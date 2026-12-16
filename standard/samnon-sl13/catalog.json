@@ -1,0 +1,15 @@
+{
+  "schema": "biwoom.catalog/1",
+  "id": "samnon-sl13",
+  "workId": "text-2232d4ff6b88a8",
+  "repository": "biwoom/samnom-studies",
+  "editions": [
+    {
+      "unit": "001",
+      "key": "C01/D2/p001",
+      "manifest": "001/C01/D2/p001/manifest.json",
+      "bytes": 914,
+      "sha256": "aceae81be3108081742d17e5dd9f0d3da8a5eee30c37fbc23dce67cd0de9821e"
+    }
+  ]
+}
