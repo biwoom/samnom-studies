@@ -1,0 +1,33 @@
+{
+  "schema": "biwoom.previous-editions/1",
+  "repository": "biwoom/samnom-studies",
+  "work": "SL13",
+  "workId": "text-2232d4ff6b88a8",
+  "release": "SL13-001-C01-D2-p003",
+  "receipt_sha256": "dcc693a5ffe295595b93dbe2323e901ebad34ebc7dea639f50d01d01ed7f1115",
+  "legacy_lock_sha256": "482d8ff0c7adf3223b4b8842838ced40a1248cc19386efdaf0d437921eedf6f5",
+  "items": [
+    {
+      "unit": "001",
+      "key": "C01/D2/p002",
+      "published": "2026-12-17",
+      "source_sha256": "2395a39c37a771501dee987fa9d87e8bed5d93c8eff255ce2c55d6e84bd36a3c",
+      "reading": {
+        "commit": "dd5efc57b296c22ecd71b4885a9069a0e8a55526",
+        "path": "works/SL13/README.md",
+        "sha256": "de41a541689a9c0624ea2d2411d3b154265c05696845adffe6428aa55be2744b"
+      }
+    },
+    {
+      "unit": "001",
+      "key": "C01/D2/p001",
+      "published": "2026-12-16",
+      "source_sha256": "d39a72a724fb2b1fa1123b8dbd08c7ee3c874b2fd7b3f1e7d205978dd3e05cb8",
+      "reading": {
+        "commit": "92c70b7e48263a9911fc95bb12d560db264db090",
+        "path": "works/SL13/README.md",
+        "sha256": "0f2e99df71532bfeb230b415853cbb709aa0b7d11352655d0d8bccbf8ee6a276"
+      }
+    }
+  ]
+}
