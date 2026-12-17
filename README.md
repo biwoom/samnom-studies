@@ -17,7 +17,9 @@
 
 ### 이전 시범판
 
-[첫 시범판 p001](https://biwoom.github.io/text/read/71f95d9ec38d65/editions/C01/D2/p001/)과 [수정 시범판 p002](https://biwoom.github.io/text/read/71f95d9ec38d65/editions/C01/D2/p002/)는 기존 주소에서 계속 읽을 수 있습니다. [수정 시범판 읽기본](works/SL13/README.md)과 [공통 공개 파일 1](standard/samnon-sl13/catalog.json)은 총서 규격 3.1.0으로 보존합니다.
+비움사이트의 판 선택과 대조에는 단계별 최신판을 표시합니다. [D1과 D2 대조](https://biwoom.github.io/text/read/71f95d9ec38d65/?view=compare&compare=versions&against=C01%2FD1%2Fp001)에서 같은 구절을 나란히 읽을 수 있습니다.
+
+[첫 시범판 C01/D2/p001](https://github.com/biwoom/samnom-studies/blob/92c70b7e48263a9911fc95bb12d560db264db090/works/SL13/README.md)과 [수정 시범판 C01/D2/p002](https://github.com/biwoom/samnom-studies/blob/dd5efc57b296c22ecd71b4885a9069a0e8a55526/works/SL13/README.md)는 이 저장소에서 읽을 수 있습니다. 이전에 인용한 비움사이트의 고정 주소와 [공통 공개 파일 1](standard/samnon-sl13/catalog.json)도 보존합니다.
 
 ## 판과 인용
 
