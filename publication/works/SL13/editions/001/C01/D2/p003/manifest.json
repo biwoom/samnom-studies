@@ -1,0 +1,30 @@
+{
+  "work": "SL13",
+  "unit": "001",
+  "key": "C01/D2/p003",
+  "stage": "D2",
+  "rule": "research-0.11.0",
+  "closed": "2026-12-17",
+  "published": "2026-12-17",
+  "rights": {
+    "notice": "한국어 역문·주석 CC0 1.0",
+    "display": true,
+    "download": true,
+    "search": true
+  },
+  "previous": "C01/D1/p001",
+  "required": [
+    "blocks",
+    "notes"
+  ],
+  "files": {
+    "edition.json": {
+      "bytes": 17258,
+      "sha256": "01df849a9efed501319956cd66fe83f3d8fac4f5cdf511304b159eb5e519a1b7"
+    },
+    "checks.json": {
+      "bytes": 550,
+      "sha256": "160b698a27b931d42ff895a0bf194da9bed43b106bc75df51d5ae1f529313cf6"
+    }
+  }
+}

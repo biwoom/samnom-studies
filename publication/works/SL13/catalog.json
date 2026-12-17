@@ -1,0 +1,58 @@
+{
+  "work": "SL13",
+  "workId": "text-2232d4ff6b88a8",
+  "targetLang": "ko",
+  "sources": [
+    {
+      "id": "T45n1852",
+      "role": "base",
+      "lang": "lzh",
+      "title": "삼론현의(三論玄義)",
+      "edition": "대정신수대장경 제45책 제1852번",
+      "provider": "CBETA",
+      "url": "https://cbetaonline.dila.edu.tw/T1852",
+      "exposure": "locator-only",
+      "rights": {
+        "notice": "서지와 행 위치만 수록합니다. 한문 원문은 CBETA에서 확인할 수 있습니다.",
+        "display": true,
+        "download": true,
+        "search": false
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "main",
+      "label": "삼론현의",
+      "order": 1
+    }
+  ],
+  "units": [
+    {
+      "unit": "001",
+      "label": "001",
+      "order": 1,
+      "part": "main",
+      "editions": [
+        {
+          "key": "C01/D1/p001",
+          "manifest": "editions/001/C01/D1/p001/manifest.json",
+          "bytes": 642,
+          "sha256": "dba1cc72b9a30c3dbf11671560c493d4b34aad5950f9fae489a9c3250348213f"
+        },
+        {
+          "key": "C01/D2/p003",
+          "manifest": "editions/001/C01/D2/p003/manifest.json",
+          "bytes": 652,
+          "sha256": "647731642f26d40677c1a7b2917efd163fde01759e1cdd572f97386a86b39958"
+        }
+      ]
+    }
+  ],
+  "legacy": {
+    "lock_sha256": "482d8ff0c7adf3223b4b8842838ced40a1248cc19386efdaf0d437921eedf6f5",
+    "units": [
+      "001"
+    ]
+  }
+}

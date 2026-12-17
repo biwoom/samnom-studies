@@ -1,0 +1,23 @@
+{
+  "format": "biwoom.publication",
+  "contract": "4.0.0",
+  "repository": "biwoom/samnom-studies",
+  "work": "SL13",
+  "workId": "text-2232d4ff6b88a8",
+  "release": "SL13-001-C01-D2-p003",
+  "status": "approved",
+  "approvedOn": "2026-12-17",
+  "publishedOn": "2026-12-17",
+  "previousReceipt": {
+    "release": "SL13-001-C01-D1-p001",
+    "receipt_sha256": "921571b0d3b7948708b649178bbe91c2d80a223febd0ae79b5a2856b483231fa"
+  },
+  "catalog_sha256": "96dc165c2fadbc35dcca872390325ed0c8a8573e49b615ef9f92116b1099bbc9",
+  "added": [
+    {
+      "unit": "001",
+      "key": "C01/D2/p003",
+      "manifest_sha256": "647731642f26d40677c1a7b2917efd163fde01759e1cdd572f97386a86b39958"
+    }
+  ]
+}

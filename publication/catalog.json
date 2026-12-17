@@ -1,0 +1,12 @@
+{
+  "format": "biwoom.publication",
+  "contract": "4.0.0",
+  "repository": "biwoom/samnom-studies",
+  "works": {
+    "SL13": {
+      "workId": "text-2232d4ff6b88a8",
+      "release": "SL13-001-C01-D2-p003",
+      "receipt_sha256": "dcc693a5ffe295595b93dbe2323e901ebad34ebc7dea639f50d01d01ed7f1115"
+    }
+  }
+}
